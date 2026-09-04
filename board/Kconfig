@@ -36,6 +36,13 @@ menu "Device Support"
 		help
 		  Say Y if you want to include support for Pixel 2 XL
 
+	config GOOGLE_PANTAH
+		bool "Support for Google Pixel 7 / 7 Pro"
+		default n
+		depends on TENSOR_G2
+		help
+		  Say Y if you want to include support for Pixel 7 / 7 Pro
+
 	config HUAWEI_AGASSI2
 		bool "Support for Huawei Mediapad T5"
 		default n

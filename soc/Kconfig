@@ -129,6 +129,12 @@ config SONY
 		help
 		  Say Y if your device uses Samsung Exynos990 SoC
 
+	config TENSOR_G2
+		bool "Support for Tensor G2 (gs201)"
+		select EXYNOS
+		help
+		  Say Y if your device uses Google's Tensor G2 SoC
+
 	config HI6250
 		bool "Support for HiSilicon Hi6250"
 		select HISILICON
